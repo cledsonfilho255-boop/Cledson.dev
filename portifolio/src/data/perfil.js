@@ -3,6 +3,16 @@ nome:'Cledson Filho',
 usuario:'Cledson',
 cargo:'estudante',
 cidade:'Cruz das Almas',
-email:'cledsonfilho7@gmail.com',
-resumo:'estou aprendendo programação e meu sonho é virar um programador senior '
+email:'cledsonfilho255@gmail.com',
+resumo:'Desenvolvedor em formação, apaixonado por tecnologia e programação ',
+habilidades:[
+  'HTML',
+  'CSS',
+  'JavaScript',
+  'React',
+  'Git',
+  'BOOTSTRAP',
+  'PYTHON',
+]
+
 }
