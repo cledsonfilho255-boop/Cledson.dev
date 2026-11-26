@@ -5,7 +5,7 @@ function Hero({ nome, cargo, resumo, cidade, foco }) {
         <section className="hero" id="topo">
             <div className="container hero__linha">
                 <div className="hero__texto">
-                    <p className="Hero__status">em busca de um trabalho</p>
+                    <p className="Hero__status">EM BUSCA DE ESTÁGIO</p>
                     <h1>
                         {nome}
                         <span>.</span>
